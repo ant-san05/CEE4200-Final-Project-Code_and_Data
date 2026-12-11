@@ -11,6 +11,10 @@ Group: Anthony, Violeta, Aya
 Utilize python 3.14.2 environment in a Jupyter notebook file.
 %pip install numpy pandas matplotlib pymoo numba platypus
 
+if platypus does not import run the following and restart kernel:
+%pip uninstall -y platypus
+%pip install platypus-opt
+
 Instructions:
 Access MainPlots.ipynb. All of our scrips are in one jupyter notebook. Start at the top (Storage vs Time) and go down code box by codebox to reproduce our plots. 
 
